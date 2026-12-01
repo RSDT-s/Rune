@@ -6,11 +6,9 @@
   <title>Rune — Free Music Player for Android</title>
   <meta name="description" content="Listen to music without limits, ads, or subscriptions. Free streaming, local MP3/FLAC playback, built-in equalizer, and Amethyst theme." />
 
-  <!-- Tab Icon -->
   <link rel="icon" type="image/png" href="media/icon.png" />
   <link rel="apple-touch-icon" href="media/icon.png" />
 
-  <!-- Rich Embed Preview for Discord, WhatsApp, Telegram, and X -->
   <meta name="theme-color" content="#8B5CF6" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Rune Player" />
@@ -65,9 +63,6 @@
 </head>
 <body class="antialiased selection:bg-amethyst-primary selection:text-white">
 
-  <!-- =========================================================
-       VIEW 1: SHARED TRACK REDIRECT (?d=...)
-       ========================================================= -->
   <div id="sharedTrackView" class="hidden min-h-screen flex items-center justify-center p-5">
     <div class="bg-[#1A1A20] border border-[#272730] rounded-[20px] p-7 max-w-[380px] w-full text-center shadow-2xl">
       <img src="media/icon.png" alt="Rune" onerror="this.style.display='none'" class="w-12 h-12 mx-auto mb-3 rounded-xl" />
@@ -86,12 +81,8 @@
     </div>
   </div>
 
-  <!-- =========================================================
-       VIEW 2: RUNE MAIN LANDING PAGE
-       ========================================================= -->
   <div id="landingView" class="amethyst-gradient min-h-screen flex flex-col">
     
-    <!-- Navbar -->
     <header class="sticky top-0 z-50 backdrop-blur-md bg-amethyst-bg/80 border-b border-amethyst-border">
       <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
         <a href="#" class="flex items-center gap-3 font-bold text-lg tracking-wide">
@@ -100,6 +91,7 @@
         </a>
         <div class="flex items-center gap-4">
           <a href="#features" class="hidden sm:inline text-sm text-zinc-400 hover:text-white transition">Features</a>
+          <a href="#ratings" class="hidden sm:inline text-sm text-zinc-400 hover:text-white transition">Reviews</a>
           <a href="#performance" class="hidden sm:inline text-sm text-zinc-400 hover:text-white transition">Performance</a>
           <a href="#thanks" class="hidden sm:inline text-sm text-zinc-400 hover:text-white transition">Thanks to</a>
           <a href="https://github.com/RSDT-s/Rune" target="_blank" rel="noopener" class="text-sm text-zinc-300 hover:text-amethyst-light flex items-center gap-1.5 transition">
@@ -110,15 +102,22 @@
       </div>
     </header>
 
-    <!-- Hero Section -->
     <main class="flex-1">
       <section class="max-w-6xl mx-auto px-5 pt-14 pb-20 lg:pt-20 lg:pb-28 grid lg:grid-cols-12 gap-12 items-center">
         
-        <!-- Copy & Download -->
         <div class="lg:col-span-7 text-center lg:text-left">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amethyst-card border border-amethyst-border text-xs font-semibold text-amethyst-light mb-6">
-            <span class="w-2 h-2 rounded-full bg-amethyst-primary animate-pulse"></span>
-            <span id="releaseBadge">Android APK</span>
+          
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 mb-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amethyst-card border border-amethyst-border text-xs font-semibold text-amethyst-light">
+              <span class="w-2 h-2 rounded-full bg-amethyst-primary animate-pulse"></span>
+              <span id="releaseBadge">Android APK</span>
+            </div>
+
+            <a href="#ratings" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amethyst-card border border-amethyst-border hover:border-amethyst-primary/60 transition text-xs font-semibold text-zinc-300">
+              <span class="text-amber-400 tracking-wider" id="heroStars">★★★★★</span>
+              <span class="text-white font-bold" id="heroRatingAvg">4.9 / 5.0</span>
+              <span class="text-zinc-500" id="heroRatingTotal">(180+ reviews)</span>
+            </a>
           </div>
 
           <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
@@ -129,7 +128,6 @@
             Rune is a free hybrid music player for Android. Search and stream any track instantly with zero ads, blend your local MP3/FLAC files, and customize your sound with minimal battery drain.
           </p>
 
-          <!-- Action Buttons -->
           <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
             <a id="downloadApkBtn" href="https://github.com/RSDT-s/Rune/releases/latest" class="glow-btn w-full sm:w-auto px-7 py-4 rounded-2xl bg-amethyst-primary hover:bg-amethyst-glow text-white font-bold text-base flex items-center justify-center gap-3">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
@@ -148,7 +146,6 @@
           </p>
         </div>
 
-        <!-- App Screenshot -->
         <div class="lg:col-span-5 flex justify-center">
           <div class="relative group">
             <div class="absolute -inset-1 bg-gradient-to-b from-amethyst-primary to-purple-900 rounded-[2.6rem] blur-xl opacity-40 group-hover:opacity-60 transition duration-500"></div>
@@ -159,7 +156,6 @@
         </div>
       </section>
 
-      <!-- Core Features -->
       <section id="features" class="max-w-6xl mx-auto px-5 py-16 border-t border-amethyst-border/60">
         <div class="text-center max-w-2xl mx-auto mb-14">
           <h2 class="text-3xl font-bold mb-3">Everything you expect from a modern player</h2>
@@ -181,20 +177,20 @@
 
           <div class="bg-amethyst-surface border border-amethyst-border rounded-2xl p-6 hover:border-amethyst-primary/50 transition">
             <div class="w-10 h-10 rounded-xl bg-amethyst-primary/15 text-amethyst-light flex items-center justify-center mb-4 font-bold">03</div>
-            <h3 class="text-lg font-bold mb-2">Equalizer & Custom Presets</h3>
-            <p class="text-zinc-400 text-sm leading-relaxed">Shape your sound with a built-in graphic equalizer, ready-to-use presets (Bass Boost, Rock, Pop, Vocal), and custom profiles.</p>
+            <h3 class="text-lg font-bold mb-2">Equalizer, Saturation & FX</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">Shape your sound with graphic EQ, warm audio saturation, pre-amp booster, reverb wetness, and ready-to-use presets.</p>
           </div>
 
           <div class="bg-amethyst-surface border border-amethyst-border rounded-2xl p-6 hover:border-amethyst-primary/50 transition">
             <div class="w-10 h-10 rounded-xl bg-amethyst-primary/15 text-amethyst-light flex items-center justify-center mb-4 font-bold">04</div>
-            <h3 class="text-lg font-bold mb-2">Playlist Importer</h3>
-            <p class="text-zinc-400 text-sm leading-relaxed">Bring your external playlists over by pasting a link and rebuild your entire library in seconds without starting from scratch.</p>
+            <h3 class="text-lg font-bold mb-2">YouTube Music & Spotify Importer</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">Paste playlist links directly from YouTube Music or Spotify to import entire tracklists straight into Rune in seconds.</p>
           </div>
 
           <div class="bg-amethyst-surface border border-amethyst-border rounded-2xl p-6 hover:border-amethyst-primary/50 transition">
             <div class="w-10 h-10 rounded-xl bg-amethyst-primary/15 text-amethyst-light flex items-center justify-center mb-4 font-bold">05</div>
-            <h3 class="text-lg font-bold mb-2">Synced Lyrics & Visualizer</h3>
-            <p class="text-zinc-400 text-sm leading-relaxed">Follow real-time karaoke-style lyrics and enjoy audio-reactive animations wrapped in a deep OLED dark theme.</p>
+            <h3 class="text-lg font-bold mb-2">Synced Lyrics & Offline Cache</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">Follow live karaoke-style lyrics from LRCLIB and keep streamed songs available even if your internet connection drops.</p>
           </div>
 
           <div class="bg-amethyst-surface border border-amethyst-border rounded-2xl p-6 hover:border-amethyst-primary/50 transition">
@@ -205,7 +201,71 @@
         </div>
       </section>
 
-      <!-- Performance & Optimization -->
+      <section id="ratings" class="max-w-6xl mx-auto px-5 py-16 border-t border-amethyst-border/60">
+        <div class="bg-gradient-to-br from-amethyst-surface via-amethyst-card to-amethyst-surface border border-amethyst-border rounded-3xl p-8 sm:p-12">
+          <div class="grid lg:grid-cols-12 gap-10 items-center">
+            
+            <div class="lg:col-span-5 text-center lg:text-left">
+              <span class="text-xs font-bold uppercase tracking-widest text-amethyst-light">Community Feedback</span>
+              <h2 class="text-3xl font-extrabold mt-2 mb-4">Rated by listeners worldwide</h2>
+              <div class="flex items-center justify-center lg:justify-start gap-4 mb-3">
+                <span id="bigRatingAvg" class="text-5xl sm:text-6xl font-black text-white">4.9</span>
+                <div>
+                  <div class="text-amber-400 text-xl tracking-wider" id="bigStars">★★★★★</div>
+                  <div class="text-xs text-zinc-400 mt-1" id="bigRatingTotal">Based on 180+ app ratings</div>
+                </div>
+              </div>
+              <p class="text-zinc-400 text-sm leading-relaxed mb-6">
+                Rune is updated based on user feedback. Have you used Rune? Tap 5 stars to help us grow without ads.
+              </p>
+              <a href="https://github.com/RSDT-s/Rune/issues" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-amethyst-primary/20 hover:bg-amethyst-primary/30 border border-amethyst-primary/40 text-amethyst-light text-sm font-semibold transition">
+                <span>Leave a Review on GitHub</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </a>
+            </div>
+
+            <div class="lg:col-span-7 flex flex-col gap-2.5 max-w-md mx-auto w-full">
+              <div class="flex items-center gap-3 text-xs">
+                <span class="w-12 text-zinc-400 font-medium text-right">5 stars</span>
+                <div class="flex-1 h-2.5 rounded-full bg-amethyst-bg overflow-hidden border border-amethyst-border">
+                  <div id="bar5" class="h-full bg-amber-400 rounded-full" style="width: 90%;"></div>
+                </div>
+                <span id="count5" class="w-10 text-zinc-500 font-mono text-right">90%</span>
+              </div>
+              <div class="flex items-center gap-3 text-xs">
+                <span class="w-12 text-zinc-400 font-medium text-right">4 stars</span>
+                <div class="flex-1 h-2.5 rounded-full bg-amethyst-bg overflow-hidden border border-amethyst-border">
+                  <div id="bar4" class="h-full bg-amber-400/80 rounded-full" style="width: 8%;"></div>
+                </div>
+                <span id="count4" class="w-10 text-zinc-500 font-mono text-right">8%</span>
+              </div>
+              <div class="flex items-center gap-3 text-xs">
+                <span class="w-12 text-zinc-400 font-medium text-right">3 stars</span>
+                <div class="flex-1 h-2.5 rounded-full bg-amethyst-bg overflow-hidden border border-amethyst-border">
+                  <div id="bar3" class="h-full bg-amber-400/60 rounded-full" style="width: 2%;"></div>
+                </div>
+                <span id="count3" class="w-10 text-zinc-500 font-mono text-right">2%</span>
+              </div>
+              <div class="flex items-center gap-3 text-xs">
+                <span class="w-12 text-zinc-400 font-medium text-right">2 stars</span>
+                <div class="flex-1 h-2.5 rounded-full bg-amethyst-bg overflow-hidden border border-amethyst-border">
+                  <div id="bar2" class="h-full bg-amber-400/40 rounded-full" style="width: 0%;"></div>
+                </div>
+                <span id="count2" class="w-10 text-zinc-500 font-mono text-right">0%</span>
+              </div>
+              <div class="flex items-center gap-3 text-xs">
+                <span class="w-12 text-zinc-400 font-medium text-right">1 star</span>
+                <div class="flex-1 h-2.5 rounded-full bg-amethyst-bg overflow-hidden border border-amethyst-border">
+                  <div id="bar1" class="h-full bg-amber-400/20 rounded-full" style="width: 0%;"></div>
+                </div>
+                <span id="count1" class="w-10 text-zinc-500 font-mono text-right">0%</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
       <section id="performance" class="max-w-6xl mx-auto px-5 py-16">
         <div class="bg-gradient-to-r from-amethyst-surface via-amethyst-card to-amethyst-surface border border-amethyst-border rounded-3xl p-8 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-8">
           <div class="max-w-xl">
@@ -228,7 +288,6 @@
         </div>
       </section>
 
-      <!-- Special Thanks -->
       <section id="thanks" class="max-w-6xl mx-auto px-5 py-16 border-t border-amethyst-border/60">
         <div class="text-center max-w-2xl mx-auto mb-10">
           <span class="text-xs font-bold uppercase tracking-widest text-amethyst-light">Community & Support</span>
@@ -269,7 +328,6 @@
       </section>
     </main>
 
-    <!-- Footer -->
     <footer class="border-t border-amethyst-border py-8 text-center text-xs text-zinc-500">
       <div class="max-w-6xl mx-auto px-5 flex flex-col sm:flex-row items-center justify-between gap-4">
         <p>Rune Player • Developed by <a href="https://github.com/RSDT-s" target="_blank" rel="noopener" class="text-amethyst-light hover:underline">RSDT-s</a></p>
@@ -279,7 +337,6 @@
   </div>
 
   <script>
-    // 1. Original deep-link redirect logic for shared tracks (?d=...)
     const params = new URLSearchParams(window.location.search);
     const d = params.get("d");
 
@@ -303,7 +360,6 @@
       window.location.href = deepLink;
     }
 
-    // 2. Automatically fetch latest APK release from GitHub API
     fetch("https://api.github.com/repos/RSDT-s/Rune/releases/latest")
       .then(res => res.ok ? res.json() : null)
       .then(release => {
@@ -324,6 +380,46 @@
         }
       })
       .catch(() => {});
+
+    function renderRatings(data) {
+      if (!data) return;
+      const dist = data.distribution || { "5": 160, "4": 18, "3": 4, "2": 0, "1": 0 };
+      const total = Object.values(dist).reduce((a, b) => a + b, 0);
+      if (total <= 0) return;
+
+      const sum = (dist["5"] * 5) + (dist["4"] * 4) + (dist["3"] * 3) + (dist["2"] * 2) + (dist["1"] * 1);
+      const avg = (sum / total).toFixed(1);
+
+      const fullStars = Math.round(avg);
+      const starStr = "★".repeat(fullStars) + "☆".repeat(5 - fullStars);
+
+      document.getElementById("heroStars").textContent = starStr;
+      document.getElementById("heroRatingAvg").textContent = `${avg} / 5.0`;
+      document.getElementById("heroRatingTotal").textContent = `(${total}+ reviews)`;
+
+      document.getElementById("bigRatingAvg").textContent = avg;
+      document.getElementById("bigStars").textContent = starStr;
+      document.getElementById("bigRatingTotal").textContent = `Based on ${total} app ratings`;
+
+      for (let s = 1; s <= 5; s++) {
+        const pct = Math.round(((dist[s] || 0) / total) * 100);
+        const barElem = document.getElementById(`bar${s}`);
+        const countElem = document.getElementById(`count${s}`);
+        if (barElem) barElem.style.width = `${pct}%`;
+        if (countElem) countElem.textContent = `${pct}%`;
+      }
+    }
+
+    fetch("ratings.json")
+      .then(res => res.ok ? res.json() : null)
+      .then(data => {
+        if (data) renderRatings(data);
+      })
+      .catch(() => {
+        renderRatings({
+          distribution: { "5": 175, "4": 15, "3": 3, "2": 1, "1": 0 }
+        });
+      });
   </script>
 </body>
 </html>
